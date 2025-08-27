@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Treats 🍕🍔</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Tasty Treats 🍽️</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1 class="animate-text">🍕 Delicious Food Delivered Fresh! 🍔</h1>
+            <p class="animate-text">Experience flavors like never before 😋</p>
+            <button onclick="scrollToMenu()">Order Now</button>
+        </div>
+    </section>
+
+    <!-- Featured Specials -->
+    <section class="featured">
+        <h2>Chef's Specials</h2>
+        <div class="featured-items">
+            <div class="featured-item">
+                <div class="emoji">🍕</div>
+                <h3>Margherita Pizza</h3>
+                <p>Classic Italian pizza with fresh basil & mozzarella.</p>
+                <button onclick="addToCart('Pizza')">Add to Cart</button>
+            </div>
+            <div class="featured-item">
+                <div class="emoji">🍝</div>
+                <h3>Spaghetti Pasta</h3>
+                <p>Rich tomato sauce with fresh herbs and parmesan.</p>
+                <button onclick="addToCart('Pasta')">Add to Cart</button>
+            </div>
+            <div class="featured-item">
+                <div class="emoji">🍰</div>
+                <h3>Chocolate Cake</h3>
+                <p>Decadent chocolate cake topped with strawberries.</p>
+                <button onclick="addToCart('Chocolate Cake')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about">
+        <h2>About Tasty Treats</h2>
+        <p>
+            At Tasty Treats, we serve gourmet meals made with love and passion.
+            From fresh ingredients to exquisite flavors, our goal is to provide an
+            unforgettable dining experience, whether you dine in or order online.
+        </p>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo">
+        <div class="promo-text">
+            <h2>Weekend Special Offer!</h2>
+            <p>Get 20% off on all orders above $30. Only this weekend!</p>
+            <button onclick="scrollToMenu()">Grab the Offer</button>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-buttons">
+            <button onclick="filterMenu('all')">All</button>
+            <button onclick="filterMenu('starter')">Starters</button>
+            <button onclick="filterMenu('main')">Main Course</button>
+            <button onclick="filterMenu('dessert')">Desserts</button>
+        </div>
+        <div class="menu-items" id="menu-items"></div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart">
+        <h2>Your Cart 🛒</h2>
+        <div id="cart-items"></div>
+        <h3>Total: $<span id="total">0</span></h3>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-container" id="testimonial-container"></div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+        <h2>Contact & Reservations</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="number" placeholder="Number of Guests" required>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 Tasty Treats. All Rights Reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
